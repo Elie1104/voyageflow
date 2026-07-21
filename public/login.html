@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connexion — VoyageFlow</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+<div class="container-fluid"><div class="row">
+  <aside class="col-lg-6 auth-side"><div><a href="/" class="text-white d-inline-flex align-items-center gap-2 fw-bold fs-4 mb-5"><span class="brand-mark bg-white text-primary"><i class="bi bi-airplane-engines"></i></span>VoyageFlow</a><h1 class="display-5 fw-bold">Retrouvez vos voyages et vos réservations.</h1><p class="lead text-white-50 mt-3">Un espace unique pour choisir une place et suivre la décision de l’administrateur.</p></div></aside>
+  <main class="col-lg-6 auth-shell"><div class="auth-card card-soft">
+    <a href="/" class="d-lg-none d-flex align-items-center gap-2 fw-bold fs-4 mb-4"><span class="brand-mark"><i class="bi bi-airplane-engines"></i></span>VoyageFlow</a>
+    <div class="eyebrow">Bienvenue</div><h1 class="h2 fw-bold mb-2">Connectez-vous</h1><p class="text-secondary mb-4">Entrez vos identifiants pour continuer.</p>
+    <div id="formAlert"></div>
+    <form id="loginForm">
+      <div class="mb-3"><label class="form-label">Adresse e-mail</label><div class="input-group"><span class="input-group-text bg-white"><i class="bi bi-envelope"></i></span><input class="form-control" name="email" type="email" required autocomplete="email"></div></div>
+      <div class="mb-4"><label class="form-label">Mot de passe</label><div class="input-group"><span class="input-group-text bg-white"><i class="bi bi-lock"></i></span><input class="form-control" name="password" type="password" required autocomplete="current-password"></div></div>
+      <button class="btn btn-vf w-100 py-3" type="submit"><i class="bi bi-box-arrow-in-right me-2"></i>Se connecter</button>
+    </form>
+    <p class="text-center text-secondary mt-4 mb-0">Pas encore de compte ? <a href="/register" class="fw-bold">S’inscrire</a></p>
+  </div></main>
+</div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script><script src="/js/shared.js"></script><script src="/js/auth.js"></script>
+</body></html>

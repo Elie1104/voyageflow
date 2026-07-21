@@ -1,0 +1,22 @@
+{
+  "name": "voyageflow-render",
+  "version": "1.0.0",
+  "description": "Application MVC de gestion de voyages avec Express et PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "db:init": "node scripts/initDb.js",
+    "admin:create": "node scripts/createAdmin.js"
+  },
+  "engines": {
+    "node": ">=22.16.0<23"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "pg": "^8.22.0"
+  }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espace voyageur — VoyageFlow</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-vf sticky-top"><div class="container-fluid px-lg-4 py-2">
+  <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="/"><span class="brand-mark"><i class="bi bi-airplane-engines"></i></span>VoyageFlow</a>
+  <div class="d-flex align-items-center gap-3"><span class="d-none d-md-inline text-secondary"><i class="bi bi-person-circle me-1"></i><span id="userName"></span></span><button class="btn btn-light border" id="logoutButton"><i class="bi bi-box-arrow-right me-1"></i><span class="d-none d-sm-inline">Déconnexion</span></button></div>
+</div></nav>
+<div class="container-fluid dashboard-shell"><div class="row">
+  <aside class="col-lg-2 sidebar">
+    <div class="small text-uppercase text-secondary fw-bold px-3 mb-2">Espace voyageur</div>
+    <a class="sidebar-link active" href="#availableTrips"><i class="bi bi-compass"></i>Voyages</a>
+    <a class="sidebar-link" href="#myReservations"><i class="bi bi-ticket-perforated"></i>Mes réservations</a>
+    <a class="sidebar-link" href="/"><i class="bi bi-house"></i>Accueil</a>
+  </aside>
+  <main class="col-lg-10 dashboard-content">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4"><div><div class="eyebrow">Tableau de bord</div><h1 class="h2 fw-bold mb-0">Bonjour, <span id="welcomeName"></span></h1></div><a href="#availableTrips" class="btn btn-vf"><i class="bi bi-plus-circle me-1"></i>Nouvelle réservation</a></div>
+    <section id="summary" class="row g-3 mb-5"></section>
+    <section id="availableTrips" class="mb-5"><div class="d-flex justify-content-between align-items-end mb-3"><div><div class="eyebrow">Disponibilités</div><h2 class="h3 fw-bold mb-0">Voyages proposés</h2></div></div><div id="tripList" class="row g-4"></div></section>
+    <section id="myReservations"><div class="eyebrow">Suivi</div><h2 class="h3 fw-bold mb-3">Mes réservations</h2><div class="card-soft table-card"><div class="table-responsive"><table class="table mb-0"><thead class="table-light"><tr><th>Voyage</th><th>Dates</th><th>Siège</th><th>Prix</th><th>Statut</th><th></th></tr></thead><tbody id="reservationTable"></tbody></table></div><div id="reservationEmpty"></div></div></section>
+  </main>
+</div></div>
+
+<div class="modal fade" id="seatModal" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content border-0 rounded-4 shadow">
+  <div class="modal-header border-0 px-4 pt-4"><div><div class="eyebrow">Choix de place</div><h2 class="modal-title h4 fw-bold" id="seatModalTitle">Sélectionner un siège</h2></div><button class="btn-close" data-bs-dismiss="modal"></button></div>
+  <div class="modal-body px-4"><p class="text-secondary" id="seatModalMeta"></p><div class="seat-legend mb-3"><span><i class="legend-dot bg-white border"></i>Disponible</span><span><i class="legend-dot bg-primary"></i>Sélectionné</span><span><i class="legend-dot" style="background:#fff3cd"></i>En attente</span><span><i class="legend-dot bg-secondary"></i>Confirmé</span></div><div id="seatGrid" class="seat-grid"></div><div class="alert alert-light border mt-3 mb-0"><i class="bi bi-info-circle me-2 text-primary"></i>Le siège reste bloqué dès l’envoi de la demande, jusqu’à la décision de l’administrateur.</div></div>
+  <div class="modal-footer border-0 px-4 pb-4"><button class="btn btn-light border" data-bs-dismiss="modal">Annuler</button><button class="btn btn-vf" id="reserveButton" disabled><i class="bi bi-send-check me-1"></i>Envoyer la demande</button></div>
+</div></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script><script src="/js/shared.js"></script><script src="/js/dashboard.js"></script>
+</body></html>
