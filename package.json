@@ -10,7 +10,7 @@
     "admin:create": "node scripts/createAdmin.js"
   },
   "engines": {
-    "node": ">=22.16.0<23"
+    "node": "22.16.0"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
